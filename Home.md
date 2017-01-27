@@ -1,3 +1,5 @@
 This fork was used to contribute a PR to [scikit-image](http://scikit-image.org/) implementing a morphological thinning algorithm originally published by [Guo and Hall (1989)](http://dl.acm.org/citation.cfm?id=62074).
 
 The original PR is [here](https://github.com/scikit-image/scikit-image/pull/1858), it was later closed and re-requested as [this PR](https://github.com/scikit-image/scikit-image/pull/2294) due to a git issue.
+
+This algorithm [is also implemented in Octave](https://octave.sourceforge.io/image/function/bwmorph.html).
