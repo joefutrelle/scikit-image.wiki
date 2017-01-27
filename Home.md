@@ -2,4 +2,4 @@ This fork was used to contribute a PR to [scikit-image](http://scikit-image.org/
 
 The original PR is [here](https://github.com/scikit-image/scikit-image/pull/1858), it was later closed and re-requested as [this PR](https://github.com/scikit-image/scikit-image/pull/2294) due to a git issue.
 
-This algorithm [is also implemented in Octave](https://octave.sourceforge.io/image/function/bwmorph.html).
+This algorithm [is also implemented](https://octave.sourceforge.io/image/function/bwmorph.html) in [octave-image](https://octave.sourceforge.io/image/index.html).
