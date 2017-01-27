@@ -1,6 +1,6 @@
 This fork was used to contribute a pull request to [scikit-image](http://scikit-image.org/) implementing a morphological thinning algorithm originally published by [Guo and Hall (1989)](http://dl.acm.org/citation.cfm?id=62074).
 
-[Here](https://github.com/scikit-image/scikit-image/blob/master/skimage/morphology/_skeletonize.py) is the source file containing my contributed function, `skeletonize_thin`.
+The pull request was merged and the implementation is available in version 0.13 of scikit-image ([code](https://github.com/scikit-image/scikit-image/blob/47eb64d6d85d137154d97dd4ebc1a58263caca65/skimage/morphology/_skeletonize.py#L105))
 
 The original PR is [here](https://github.com/scikit-image/scikit-image/pull/1858), it was later closed and re-requested as [this PR](https://github.com/scikit-image/scikit-image/pull/2294) due to a git issue.
 
